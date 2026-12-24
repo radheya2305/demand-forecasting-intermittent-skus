@@ -1,0 +1,6 @@
+quadrant,sku_count,wape_naive_pct,wape_sma3_pct,wape_ets_pct,wape_croston_sba_pct,wape_segmented_policy_pct,bias_segmented_pct,fva_vs_naive_pts,fva_vs_sma3_pts,ss_sma3_usd,ss_segmented_usd,ss_savings_usd,ss_savings_pct
+Smooth,438,56.4,48.6,43.2,40.7,43.2,11.7,13.2,5.4,3840338,3483070,357268,9.3
+Erratic,152,115.9,86.0,82.6,78.7,82.6,4.5,33.3,3.4,2807993,2694424,113569,4.0
+Intermittent,427,145.2,129.4,122.2,119.5,119.5,9.9,25.7,9.9,3886910,3397973,488937,12.6
+Lumpy,183,151.4,138.8,132.0,125.0,125.0,-14.1,26.4,13.8,4537490,4006191,531299,11.7
+ALL SKUs,1200,84.1,71.0,65.6,62.5,64.8,8.2,19.3,6.2,15072731,13581658,1491073,9.9
